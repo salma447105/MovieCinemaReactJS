@@ -19,13 +19,14 @@ import MenuRoundedIcon from '@mui/icons-material/MenuRounded';
 import { NavLink, Link as RouterLink, useLocation } from 'react-router-dom';
 import { Link } from '@mui/material';
 
-const pages = ['Home', 'New', 'About'];
+const pages = ['Home', 'New', 'About', 'Favorites'];
 const settings = ['Profile', 'Account', 'Dashboard', 'Logout'];
 
 const pageLink = new Map()
 pageLink.set('Home', '/');
 pageLink.set('New', '/new')
 pageLink.set('About', '/about')
+pageLink.set('Favorites', '/favorites')
 console.log(pageLink)
 function ResponsiveAppBar() {
   const [anchorElNav, setAnchorElNav] = React.useState(null);
